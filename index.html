@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Finger Tracker - Angka 8</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <script src="https://unpkg.com/ml5@0.12.2/dist/ml5.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <div class="sidebar">
+            <h2>AI Finger Tracker</h2>
+            <p class="desc">Arahkan jari telunjuk ke kamera untuk menyusuri koordinat angka 8 secara presisi.</p>
+            
+            <div class="status-box">
+                <div class="status-item">
+                    <span>Kamera:</span>
+                    <span id="status-kamera" class="loading">Memuat Kamera...</span>
+                </div>
+                <div class="status-item">
+                    <span>Pelacakan Jari:</span>
+                    <span id="status-hand" class="error">TANGAN TIDAK TERDETEKSI</span>
+                </div>
+                <div class="status-item">
+                    <span>Target Node:</span>
+                    <span id="target-node" class="highlight">NODE 1 / 16</span>
+                </div>
+            </div>
+
+            <div class="instruction">
+                💡 <strong>PETUNJUK RESURSI:</strong><br>
+                Dekatkan ujung jari telunjuk Anda pada titik lingkaran emas yang berkedip secara berurutan hingga jalur menyala sempurna.
+            </div>
+            
+            <div class="footer">Netlify Deploy</div>
+        </div>
+
+        <div class="canvas-container" id="canvas-holder">
+            </div>
+    </div>
+
+    <script src="sketch.js"></script>
+</body>
+</html>
